@@ -40,6 +40,7 @@ Python, Jupyter Notebook, Power BI
 - Follow up with new accounts every month.
 
 ## Project Structure
+- `Data/` - dataset
 - `Notebook/` - analysis notebook
 - `dashboard/` - Power BI dashboard (.pbix)
 - `images/` - charts
